@@ -1,0 +1,109 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="MZLkPs29ehh75aaNZeVB">
+    <mxGraphModel dx="1125" dy="837" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-1" parent="1" style="align=left;overflow=fill;html=1;dropTarget=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt;Component&amp;gt;&amp;gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b&gt;Antarmuka Hasil Studi&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;sumber objek antar muka&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;:sistem peminjaman&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;(squence pertemuan 7)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;Membutuhkan layanan nilai&lt;br&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="110" width="190" x="170" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-2" parent="3ytBL137b5ZO-M2q4zZy-1" style="shape=component;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+          <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+            <mxPoint x="-24" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-3" parent="1" style="align=left;overflow=fill;html=1;dropTarget=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt;Component&amp;gt;&amp;gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b&gt;Pengelola nilai&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;isi class (Pertemuan 8)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;Nilai mata kuliah&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;Package: Akademuk&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;Menyediakan:Layanan nilai&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;Membutuhkan: Layanan Mahasiswa&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="200" x="550" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-4" parent="3ytBL137b5ZO-M2q4zZy-3" style="shape=component;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+          <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+            <mxPoint x="-24" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-5" parent="1" style="align=left;overflow=fill;html=1;dropTarget=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt;Component&amp;gt;&amp;gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b&gt;Pengelola Mahasiswa&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;isi class (Pertemuan 8)&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;mahasiswa&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;Package: Akademik&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;Menyediakan: Layanan mahasiswa&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="110" width="230" x="940" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-6" parent="3ytBL137b5ZO-M2q4zZy-5" style="shape=component;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+          <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+            <mxPoint x="-24" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-7" parent="1" style="shape=providedRequiredInterface;html=1;verticalLabelPosition=bottom;sketch=0;labelPerimeter=1;direction=west;" value="" vertex="1">
+          <mxGeometry height="25" width="25" x="441" y="210.5" as="geometry" />
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="layanan peminjaman" vertex="1">
+          <mxGeometry width="125" x="393" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="inputNilai(nilai: it)&lt;div&gt;Publikasikan()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="10" width="110" x="398.5" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-10" edge="1" parent="1" source="3ytBL137b5ZO-M2q4zZy-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="3ytBL137b5ZO-M2q4zZy-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="222.5" />
+              <mxPoint x="420" y="222.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-11" edge="1" parent="1" source="3ytBL137b5ZO-M2q4zZy-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.655;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="3ytBL137b5ZO-M2q4zZy-3">
+          <mxGeometry relative="1" x="0.0608" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="223" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-12" parent="1" style="shape=providedRequiredInterface;html=1;verticalLabelPosition=bottom;sketch=0;labelPerimeter=1;direction=west;" value="" vertex="1">
+          <mxGeometry height="25" width="25" x="825" y="209.5" as="geometry" />
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Layanan mahasiswa" vertex="1">
+          <mxGeometry height="30" width="120" x="780" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Tambah()&lt;div&gt;Ubah()&lt;br&gt;&lt;div&gt;Hapus()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="162.5" x="759" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-15" edge="1" parent="1" source="3ytBL137b5ZO-M2q4zZy-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="3ytBL137b5ZO-M2q4zZy-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="222.5" />
+              <mxPoint x="760" y="222.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-16" edge="1" parent="1" source="3ytBL137b5ZO-M2q4zZy-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.005;entryY=0.655;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="3ytBL137b5ZO-M2q4zZy-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-17" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="546" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-18" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="935" y="217" as="geometry" />
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;dependency&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="427.5" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-20" edge="1" parent="1" source="3ytBL137b5ZO-M2q4zZy-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=open;endFill=0;" target="3ytBL137b5ZO-M2q4zZy-5">
+          <mxGeometry relative="1" x="0.3367" as="geometry">
+            <Array as="points">
+              <mxPoint x="645" y="330" />
+              <mxPoint x="1027.2" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-21" edge="1" parent="1" source="3ytBL137b5ZO-M2q4zZy-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.197;entryY=0.992;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=open;endFill=0;dashed=1;" target="3ytBL137b5ZO-M2q4zZy-3">
+          <mxGeometry relative="1" x="-0.1474" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="310" />
+              <mxPoint x="587.4" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;independency&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="810.25" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="3ytBL137b5ZO-M2q4zZy-23" parent="1" style="shape=note;strokeWidth=2;fontSize=14;size=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#666600;" value="Catatan: nama komponen dan nama interface adalah keputusan desain. Operasi interface sama persis dengan nama method class Pertemuan 8. Assembly connector menghubungkan soket required interface ke bola provided interface; panah putus-putus adalah dependency dari komponen pemakai ke komponen penyedia. Port pada Pengelola Peminjaman adalah titik interaksi Layanan Peminjaman pada batas komponen." vertex="1">
+          <mxGeometry height="80" width="960" x="170" y="410" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
